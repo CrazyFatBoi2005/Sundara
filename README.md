@@ -32,6 +32,10 @@ build/bin/Release/SundaraTransportProbe "$PWD/build/VST3/Release/Sundara.vst3" \
 
 The transport probe loads the VST3 in a small test host and sends forward and backward seek positions with playback stopped. It checks the player position and the decoded frame's presentation time with a 1 ms tolerance.
 
+## Verification
+
+The Apple Silicon prototype was scanned and opened in FL Studio 2026.1.3. It decoded and displayed frame zero of the 30 fps sync clip with the host stopped. The Steinberg validator passed all 47 checks. The test host confirmed four stopped seeks with the expected decoded frames. The stopped Playlist seek test in FL Studio remains open.
+
 ## Roadmap
 
 - Import the source soundtrack as an editable Audio Clip.

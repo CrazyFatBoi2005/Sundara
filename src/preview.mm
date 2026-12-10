@@ -131,11 +131,11 @@ NSString* timecode(double seconds)
 
     placeholder = label(@"Open a reference video", 22, NSFontWeightSemibold, 0xEDF2F2);
     placeholder.alignment = NSTextAlignmentCenter;
-    placeholder.frame = NSMakeRect(72, 156, 560, 32);
+    placeholder.frame = NSMakeRect(72, 202, 560, 32);
     [monitor addSubview:placeholder];
     instruction = label(@"Drop a video here or choose Open Video", 13, NSFontWeightRegular, 0x9DAEB7);
     instruction.alignment = NSTextAlignmentCenter;
-    instruction.frame = NSMakeRect(72, 193, 560, 21);
+    instruction.frame = NSMakeRect(72, 176, 560, 21);
     [monitor addSubview:instruction];
 
     progressTrack = panel(0x26353B, 0x26353B, 2);
